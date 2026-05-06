@@ -1,0 +1,25 @@
+<?php return array (
+  'parameters' => 
+  array (
+    'database_host' => 'localhost',
+    'database_port' => '',
+    'database_name' => 'sweetpapayahomebd',
+    'database_user' => 'sweetpapayahobdu',
+    'database_password' => '0Xc6t3!h5&2Ilg19b5',
+    'database_prefix' => 'sph_',
+    'database_engine' => 'InnoDB',
+    'mailer_transport' => 'smtp',
+    'mailer_host' => '127.0.0.1',
+    'mailer_user' => NULL,
+    'mailer_password' => NULL,
+    'secret' => '3ThOpfY23Y2w9y3OKEGhqKkVADImxInMGC2nWPaave2D2CLpB6HDxREbpDdqN8Ci',
+    'ps_caching' => 'CacheMemcache',
+    'ps_cache_enable' => false,
+    'ps_creation_date' => '2023-02-10',
+    'locale' => 'es-ES',
+    'use_debug_toolbar' => true,
+    'cookie_key' => 'wFORaAhFZhqykxWz8gsETPxI7HEpdudnDV1IPMX7NP8hsqpK5uOtUgD859aKARqP',
+    'cookie_iv' => '759TkLNkEW6ocYLwg2KI441iK0XisJos',
+    'new_cookie_key' => 'def0000077362099d3e169767c07da387be3b3e941dd22f0397bd321e7cfad161293e8d845be1481215b8e0490e5b68b830e06341b71b71c86bd238278d1a49af44c6ceb',
+  ),
+);
